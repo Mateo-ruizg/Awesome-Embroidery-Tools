@@ -25,6 +25,7 @@ A curated collection of embroidery tools, machine resources, file format guides,
 ## 🔄 File Converters
 
 - Online embroidery converters
+- [CutReady SVG to PES](https://cutready.site/svg-to-pes) - Convert simple SVG artwork to PES with a stitch preview in the browser.
 - Format compatibility resources
 
 ---
