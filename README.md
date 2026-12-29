@@ -13,6 +13,13 @@ A curated collection of embroidery tools, machine resources, file format guides,
 
 ---
 
+## 🧶 Cross Stitch Calculators
+
+- [Cross stitch fabric size calculator](https://z-ax.com/crossstitch/tools/cross-stitch-fabric-size-calculator/) - free web tool: finished size and fabric needed from stitch count and Aida count.
+- [Cross stitch floss calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/) - estimates how many skeins of embroidery floss a pattern needs.
+
+---
+
 ## 📁 File Format Guides
 
 - DST File Guide
